@@ -1,0 +1,166 @@
+[
+  {
+    "id": "stage-0",
+    "order": 0,
+    "title": "Validation",
+    "timing": "Month 1 · 30–60 kg of samples · 0 BHD payroll",
+    "tagline": "For proof of product and first reactions.",
+    "description": "A cheap proof-of-concept for the INJAZ judging panel, with zero CR, lease or SCE drag. Make 30–60 kg of test briquettes with a drum retort/TLUD, hand grinding and solar racks to test burn time, ash and smoke, then hand out free samples to tikka stalls, shisha lounges and kashta buyers.",
+    "proves": "That it burns: ignition, low smoke, ash behaviour and early reactions from tikka, shisha and kashta buyers.",
+    "milestone": "Clean burn tests, initial buyer interest and signed LOIs.",
+    "unlocks": "Stage 1 — Lean pilot, with real paid orders.",
+    "unlocksStageId": "stage-1",
+    "roles": [
+      {
+        "role": "Founders and team",
+        "detail": "Café bucket swaps, manual prep, sample drops and collecting LOIs."
+      },
+      {
+        "role": "Space host",
+        "detail": "A school, university, incubator or farm with a vented outdoor test spot, like a house garage."
+      },
+      {
+        "role": "Batch drum retort / TLUD",
+        "detail": "Oxygen-free pyrolysis at 350–400°C on small dried charges."
+      },
+      {
+        "role": "Basic prep and press",
+        "detail": "Solar mesh racks, a manual grinder and lever mold, and a digital scale, all operated by the team."
+      }
+    ],
+    "operations": {
+      "during": [
+        "Run small oxygen-free test charges (350–400°C) in a basic batch drum retort/TLUD. Hand-grind or mill the char and sun-dry it on mesh racks."
+      ],
+      "post": [
+        "Hand out free sample packs to tikka stalls, shisha lounges and kashta buyers. Log burn time, ash, smoke and early buyer feedback to unlock Stage 1, and start online marketing."
+      ]
+    },
+    "sourceIds": ["pitch_deck"]
+  },
+  {
+    "id": "stage-1",
+    "order": 1,
+    "title": "Lean Pilot",
+    "timing": "Months 2–4 · 150–300 kg a month · 0 BHD payroll",
+    "tagline": "For repeatable mini-batches and real sales.",
+    "description": "Repeatable mini-batches of 150–300 kg a month in a low-cost shared bay or incubator, with founder-led labor at 0 BHD salary. Fulfil early retail and shisha orders, refine the starch binder and collect signed LOIs before buying heavy equipment.",
+    "proves": "That people pay: real paid orders for shisha and kashta boxes, cash collected and LOIs signed before heavy gear.",
+    "milestone": "Signed LOIs and pre-orders to unlock Stage 2.",
+    "unlocks": "Stage 2 — Commercial, with a 3-phase bay and continuous pyrolysis.",
+    "unlocksStageId": "stage-2",
+    "roles": [
+      {
+        "role": "Founders and operations lead",
+        "detail": "Scheduled café and palm routes, batch logs, and direct B2C/B2B drops done physically by the team."
+      },
+      {
+        "role": "Shared workshop or incubator",
+        "detail": "Keeps fixed rent near zero while the workflow is tested in the garage."
+      },
+      {
+        "role": "Sealed batch retort, condenser and trap",
+        "detail": "Cleaner carbonisation and tar/gas handling."
+      },
+      {
+        "role": "Motorised prep and extruder",
+        "detail": "Faster milling, starch mixing, extrusion and sealing."
+      }
+    ],
+    "operations": {
+      "during": [
+        "Run batch pyrolysis with basic condenser and smoke control in a low-cost shared bay or incubator. Blend cooled char with ~6% food-grade starch, extrude mini-runs and solar-cure."
+      ],
+      "post": [
+        "Fulfil early paid retail and shisha orders through founder/team swap-and-drop loops; recycle fines into the next mix; collect signed LOIs or pre-orders to unlock Stage 2."
+      ]
+    },
+    "sourceIds": ["pitch_deck"]
+  },
+  {
+    "id": "stage-2",
+    "order": 2,
+    "title": "Commercial",
+    "timing": "Month 5+ · 1,000–2,500 kg a month (1,500 kg base) · founder-led launch, first hire gated",
+    "tagline": "For scaled volume after demand is proven.",
+    "description": "Triggered at ~300+ kg a month in committed demand or a grant (for example Tamkeen). Funds a 3-phase Salmabad/Sitra bay with a SPEC-AUG-200 continuous pyrolysis unit, shredder, extruder and one operator, for 1,000–2,500 kg a month.",
+    "proves": "That the factory can scale: head-to-toe self-supplied production once demand is in LOIs or a grant is co-funding it.",
+    "milestone": "Recurring orders cross ~1,800–2,500+ kg a month; then the gated first operator is hired.",
+    "unlocks": "Stage 3 — Max-profit scale.",
+    "unlocksStageId": "stage-3",
+    "roles": [
+      {
+        "role": "Founders and operations team (0 BHD launch payroll)",
+        "detail": "Run the initial 3-phase batches, café swap loops and direct tikka/shisha drops."
+      },
+      {
+        "role": "Milestone-gated operator",
+        "detail": "First hire at 200 BHD a month base plus 2026 LMRA/benefits, triggered only once recurring orders cross ~1,800–2,500+ kg a month."
+      },
+      {
+        "role": "SPEC-AUG-200 continuous pyrolysis",
+        "detail": "350–400°C auger reactor with condenser, water seal and flare/afterburner."
+      },
+      {
+        "role": "Shredder, mixer and extruder",
+        "detail": "Processes fibrous sa’af fronds and high-density logs."
+      },
+      {
+        "role": "Compliance and utilities",
+        "detail": "400V 3-phase bay, Sijilat CR and licensing, municipal fee, SCE controls and EWA tariffs."
+      }
+    ],
+    "operations": {
+      "during": [
+        "Run continuous/auger pyrolysis (SPEC-AUG-200) with water-bubbler seal and flare/afterburner in a 3-phase Salmabad/Sitra bay. Keep electricity batched under EWA’s 5,000 kWh a month non-domestic tier: 22 fils/kWh up to 5,000 kWh, 32 fils/kWh above; water 775 fils/m³ plus a 20% sewage fee and 1 BHD a month account admin.",
+        "Operate founder/team-led (0 BHD payroll) to clear the ~706.40 BHD a month fixed overhead first. Trigger one operator (200 BHD a month base plus LMRA/benefits) only once recurring demand crosses ~1,800–2,500+ kg a month."
+      ],
+      "post": [
+        "Screen for drop-hardness and QA, and recycle broken fines. Pack retail boxes and bulk sacks.",
+        "Run scheduled in-house café swap-bucket pickups and direct B2B/retail deliveries (no MERCO), and issue quarterly weighed Burnfire diversion reports."
+      ]
+    },
+    "sourceIds": ["pitch_deck"]
+  },
+  {
+    "id": "stage-3",
+    "order": 3,
+    "title": "Max-Profit Scale",
+    "timing": "Year 1+ · 3,000+ kg a month · two operators at 400 BHD a month base plus LMRA/benefits",
+    "tagline": "For peak net margin and the retail mix.",
+    "description": "Shift away from commodity bulk into branded retail kashta and shisha boxes (40%), recurring lounge refills (35%) and tikka bulk sacks (25%) at 3,000+ kg a month. Upgrades to a continuous kiln/dryer, a retail packing line and two-operator shifts.",
+    "proves": "That the mix can carry a higher net margin and a stronger retail brand, with signed B2B and retail LOIs.",
+    "milestone": "Signed B2B and retail LOIs for the add-on, and a sustained 3,000+ kg a month.",
+    "unlocks": "A full retail and B2B operation at 3,000+ kg a month.",
+    "unlocksStageId": null,
+    "roles": [
+      {
+        "role": "Plant operators (2 staff)",
+        "detail": "Scale from Stage 2’s gated first hire to two-operator shifts across pyrolysis, drying/milling, extrusion and QA packing. 400 BHD a month base plus LMRA/benefits."
+      },
+      {
+        "role": "High-throughput pyrolysis and drying line",
+        "detail": "Upgraded continuous reactor, rotary/forced-air drying, and dust/tar abatement kept under EWA’s 5,000 kWh tier where possible."
+      },
+      {
+        "role": "Commercial extruder and retail packing line",
+        "detail": "Automated cube/log pressing, weighing, heat-sealing and boxed kashta/shisha branding."
+      },
+      {
+        "role": "Compliance and account controls",
+        "detail": "Industrial lease, emissions audits and LMRA fees (7.5 BHD per worker a month in 2026; 10 BHD from January 2027), plus GOSI, medical and benefits buffers."
+      }
+    ],
+    "operations": {
+      "during": [
+        "Scale from Stage 2’s gated first hire to two-operator shifts across higher-throughput continuous pyrolysis, forced/rotary drying, and automated retail packing and sealing.",
+        "Manage the industrial lease, emissions and SCE audits, EWA off-peak drying discipline, and LMRA Edit No. 79/2025 monthly worker fees: 7.5 BHD per worker a month in 2026, 10 BHD per worker a month from 1 January 2027 for the first five foreign workers, plus GOSI, medical and benefits buffers."
+      ],
+      "post": [
+        "Prioritise high-margin retail kashta and shisha boxes (~40%) alongside recurring lounge refills (~35%) and tikka bulk sacks (~25%) to sustain a ~2.00 BHD/kg blended realisation.",
+        "Manage direct multi-route SLAs, retail restocks and quarterly ESG landfill-diversion reporting."
+      ]
+    },
+    "sourceIds": ["pitch_deck"]
+  }
+]

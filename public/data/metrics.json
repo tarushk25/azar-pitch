@@ -1,0 +1,50 @@
+[
+  {
+    "id": "burn-test",
+    "label": "Burn test",
+    "unit": "result",
+    "value": null,
+    "dateMeasured": null,
+    "note": "First reading from the Stage 0 test briquettes: ignition, smoke and ash."
+  },
+  {
+    "id": "cost-per-kilo",
+    "label": "Cost per kilo",
+    "unit": "BHD / kg",
+    "value": null,
+    "dateMeasured": null,
+    "note": "Will be built from a costed Stage 1 batch."
+  },
+  {
+    "id": "price-achieved",
+    "label": "Price achieved",
+    "unit": "BHD / kg",
+    "value": null,
+    "dateMeasured": null,
+    "note": "From paid sales, not the deck’s planning prices."
+  },
+  {
+    "id": "signed-lois",
+    "label": "Signed LOIs",
+    "unit": "agreements",
+    "value": null,
+    "dateMeasured": null,
+    "note": "The Stage 0 gate asks for clean tests and early buyer interest first."
+  },
+  {
+    "id": "monthly-volume",
+    "label": "Monthly volume",
+    "unit": "kg / month",
+    "value": null,
+    "dateMeasured": null,
+    "note": "From sales records once there are any."
+  },
+  {
+    "id": "gross-margin",
+    "label": "Gross margin",
+    "unit": "%",
+    "value": null,
+    "dateMeasured": null,
+    "note": "Measured once the deck’s planning costs and prices are replaced by real ones."
+  }
+]

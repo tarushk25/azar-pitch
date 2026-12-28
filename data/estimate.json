@@ -1,0 +1,156 @@
+{
+  "currency": "BHD",
+  "budgets": [
+    {
+      "stageId": "stage-0",
+      "low": 120,
+      "high": 180,
+      "note": "Validation budget in the phased scaling plan: 30–60 kg of test briquettes and free samples."
+    },
+    {
+      "stageId": "stage-1",
+      "low": 450,
+      "high": 650,
+      "note": "Lean pilot budget in the phased scaling plan: repeatable mini-batches and real paid orders."
+    },
+    {
+      "stageId": "stage-2",
+      "low": 1500,
+      "high": 2200,
+      "note": "Commercial setup budget: a 3-phase bay, continuous pyrolysis, shredder, extruder and one gated operator."
+    },
+    {
+      "stageId": "stage-3",
+      "low": 4500,
+      "high": 6000,
+      "addOn": true,
+      "note": "Add-on budget for the max-profit scale: kiln/dryer expansion, retail packing line and utility and safety deposits."
+    }
+  ],
+  "stages": [
+    {
+      "stageId": "stage-0",
+      "capEx": {
+        "headline": "~150 BHD",
+        "lines": [
+          { "label": "Drum retort", "low": 40, "high": 60, "note": "Batch drum retort / TLUD." },
+          { "label": "Solar mesh and drying", "low": 30, "high": 30, "note": "Mesh racks for sun-drying char." },
+          { "label": "Manual mill, mold and scale", "low": 50, "high": 50, "note": "Hand grinding, lever mold and weighing." },
+          { "label": "PPE and fire safety", "low": 30, "high": 30, "note": "Personal protection and fire safety." }
+        ],
+        "note": "Line items total about BHD 150–170; the deck quotes CapEx at about BHD 150."
+      },
+      "opEx": {
+        "label": "~45 BHD a month",
+        "points": ["Fuel for local pickups", "~6% food-grade starch", "Sample bags and labels"]
+      },
+      "gate": "Gate metric, not profit. Unlocks customers for Stage 1 only after clean burn tests, initial buyer interest and LOIs."
+    },
+    {
+      "stageId": "stage-1",
+      "capEx": {
+        "headline": "~550 BHD cumulative / ~400 BHD add-on",
+        "points": [
+          "Upgraded retort and hardware",
+          "Motorised grinder and extruder",
+          "Curing racks",
+          "Sealer and labels"
+        ],
+        "note": "The deck quotes CapEx as ~550 BHD cumulative, of which ~400 BHD is the Stage 1 add-on."
+      },
+      "opEx": {
+        "label": "~145 BHD a month at 300 kg",
+        "points": ["Shared or incubator fee", "EWA utilities at the 22 fils/kWh tier", "Van fuel", "Starch at ~6%", "Bags"]
+      },
+      "model": {
+        "volumeDefault": 300,
+        "volumeMin": 100,
+        "volumeMax": 600,
+        "volumeStep": 25,
+        "priceDefault": 1.6,
+        "priceMin": 1.0,
+        "priceMax": 2.4,
+        "priceStep": 0.05,
+        "variableCostPerKg": 0.42,
+        "fixedMonthly": 145,
+        "capExLow": 650,
+        "capExHigh": 650,
+        "reference": "300 kg a month at ~1.60 BHD/kg"
+      },
+      "roiNote": "In the deck: ~480 BHD revenue – ~126 BHD COGS – ~145 BHD fixed = ~209 BHD a month profit, about 3.1 months simple payback on ~650 BHD total."
+    },
+    {
+      "stageId": "stage-2",
+      "capEx": {
+        "headline": "~2,000 BHD",
+        "lines": [
+          { "label": "Pyrolysis and gas train", "low": 950, "high": 950, "note": "SPEC-AUG-200 continuous pyrolysis with gas handling." },
+          { "label": "Shredder and drying", "low": 350, "high": 350, "note": "Shredder and drying equipment." },
+          { "label": "Mixer, extruder and QA", "low": 450, "high": 450, "note": "Mixing, extrusion and quality checks." },
+          { "label": "Swap bins, PPE and licensing", "low": 250, "high": 250, "note": "Swap bins, personal protection and licensing." }
+        ],
+        "note": "The deck groups these as pyrolysis and gas train (~950) plus shredder and drying (~350); mixer, extruder and QA (~450) plus swap bins, PPE and licensing (~250)."
+      },
+      "opEx": {
+        "label": "~1,156 BHD a month at 1,500 kg",
+        "points": [
+          "~450 BHD variable COGS at ~0.30 BHD/kg for starch and packaging",
+          "~706 BHD fixed: lease, ~10% municipal fee, EWA utilities, self-delivery fuel and maintenance, compliance",
+          "0 BHD launch payroll"
+        ]
+      },
+      "model": {
+        "volumeDefault": 1500,
+        "volumeMin": 500,
+        "volumeMax": 3000,
+        "volumeStep": 100,
+        "priceDefault": 1.6,
+        "priceMin": 1.0,
+        "priceMax": 2.4,
+        "priceStep": 0.05,
+        "variableCostPerKg": 0.3,
+        "fixedMonthly": 706,
+        "capExLow": 2000,
+        "capExHigh": 2000,
+        "reference": "1,500 kg a month at ~1.60 BHD/kg blended"
+      },
+      "roiNote": "In the deck: ~2,400 BHD revenue – ~1,156 BHD OpEx = ~1,244 BHD a month net, about 1.6 months simple payback on ~2,000 BHD CapEx."
+    },
+    {
+      "stageId": "stage-3",
+      "capEx": {
+        "headline": "~4,500–6,000 BHD add-on",
+        "points": [
+          "Higher-capacity kiln and dryer expansion",
+          "Commercial extruder and retail packing line",
+          "Extra swap bins",
+          "Utility and safety deposits"
+        ],
+        "note": "Add-on to Stage 2. Gated to signed B2B and retail LOIs."
+      },
+      "opEx": {
+        "label": "~2,800 BHD a month at 3,000 kg",
+        "points": [
+          "~1,260 BHD variable COGS",
+          "~1,540 BHD fixed: 400 BHD wages, ~115 BHD LMRA/benefits buffer, ~600 BHD bay lease and municipal fee, ~120 BHD EWA, ~180 BHD self-delivery fuel and maintenance, ~125 BHD compliance and QA"
+        ]
+      },
+      "model": {
+        "volumeDefault": 3000,
+        "volumeMin": 1500,
+        "volumeMax": 6000,
+        "volumeStep": 150,
+        "priceDefault": 2.0,
+        "priceMin": 1.2,
+        "priceMax": 3.0,
+        "priceStep": 0.05,
+        "variableCostPerKg": 0.42,
+        "fixedMonthly": 1540,
+        "capExLow": 4500,
+        "capExHigh": 6000,
+        "reference": "3,000 kg a month at ~2.00 BHD/kg blended"
+      },
+      "roiNote": "In the deck: ~6,000 BHD revenue – ~2,800 BHD total OpEx = ~3,200 BHD a month, about 1.4–1.9 months simple payback on the Stage 3 add-on, gated to signed B2B and retail LOIs."
+    }
+  ]
+}

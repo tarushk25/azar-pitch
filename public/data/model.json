@@ -1,0 +1,200 @@
+{
+  "problem": {
+    "stats": [
+      {
+        "id": "organic-waste",
+        "prefix": "~",
+        "value": "193,000",
+        "unit": "tonnes/yr",
+        "text": "of organic waste. Bahrain is the 12th highest household-waste generator per person globally and the highest in the GCC, at 171 kg per person a year.",
+        "bullets": [
+          "Around 40–46% of municipal waste is organic food and bio-waste, including daily coffee grounds.",
+          "The stream is driven by food waste and by cutting and pruning date palms."
+        ],
+        "sourceIds": ["climate_2019", "frontiers_2023", "pitch_deck"]
+      },
+      {
+        "id": "charcoal-imports",
+        "prefix": "~",
+        "value": "10,100",
+        "unit": "tonnes/yr",
+        "text": "of charcoal imported into Bahrain, the 43rd largest charcoal importer globally.",
+        "bullets": [
+          "Askar, Bahrain’s only municipal landfill, is already at capacity.",
+          "Wet coffee grounds and food scraps release methane, foul odours and leachate."
+        ],
+        "sourceIds": ["wits_2024", "climate_2019", "pitch_deck"]
+      },
+      {
+        "id": "diversion-target",
+        "prefix": "",
+        "value": "75%",
+        "unit": "diversion target",
+        "text": "for municipal waste in Bahrain’s National Waste Management Strategy.",
+        "bullets": [
+          "The strategy targets diverting up to 75% of municipal waste away from Askar.",
+          "That gives local upcycling ventures a direct policy tailwind."
+        ],
+        "sourceIds": ["pitch_deck", "frontiers_2023"]
+      }
+    ],
+    "note": "The three figures are reproduced from the pitch deck. The deck’s bibliography is the authority for the waste and charcoal framing. A World Bank WITS record for 2024 puts Bahrain’s wood-charcoal imports at about 10,200 tonnes, the same order as the deck’s rounded ~10,100. The 75% diversion target is stated in the deck; it is not independently restated here."
+  },
+  "process": {
+    "steps": [
+      {
+        "id": "pre",
+        "phase": "Before the kiln",
+        "title": "Raw materials",
+        "text": "Brewed coffee waste and pruned date-palm waste, with about 6% food-grade starch binder. Wood-free and clean: zero trees cut down.",
+        "bullets": [
+          "Spent coffee grounds from cafés and mall outlets",
+          "Clean pruned date-palm fronds (sa’af)",
+          "~6% food-grade starch binder"
+        ],
+        "sourceIds": ["en13010054", "su14031134", "en9050374", "pitch_deck"]
+      },
+      {
+        "id": "during",
+        "phase": "Inside the retort",
+        "title": "Pyrolysis",
+        "text": "Dried feedstock is carbonised in an oxygen-free retort into clean biochar. No mineral coal dust, paraffin wax or chemical lighter fluids.",
+        "bullets": [
+          "Oxygen-free batch pyrolysis at 350–400°C in Stage 0",
+          "Continuous auger pyrolysis in Stages 2–3",
+          "Char is cooled, milled and screened"
+        ],
+        "sourceIds": ["en17205082", "en15051941", "pitch_deck"]
+      },
+      {
+        "id": "post",
+        "phase": "After carbonisation",
+        "title": "Briquettes and use",
+        "text": "Char is blended with the starch binder and pressed into uniform briquettes for cooking and shisha: steady heat, low ash and cleaner smoke.",
+        "bullets": [
+          "Retail kashta and shisha boxes",
+          "Recurring lounge refills",
+          "Tikka bulk sacks"
+        ],
+        "sourceIds": ["en13010054", "pitch_deck"]
+      }
+    ],
+    "importReplacement": "Import replacement: cheaper and more reliable than imported charcoal when shipping is disrupted.",
+    "flowSteps": [
+      {
+        "id": "feedstock",
+        "label": "Feedstock",
+        "note": "0 BHD feedstock. Spent coffee grounds from cafés and clean pruned date-palm fronds (sa’af), collected on in-house swap-bucket loops."
+      },
+      {
+        "id": "drying",
+        "label": "Drying",
+        "note": "Solar mesh racks in Stage 0 and a low-cost greenhouse or shared bay later. Dry feedstock makes a more consistent char."
+      },
+      {
+        "id": "pyrolysis",
+        "label": "Pyrolysis",
+        "note": "Oxygen-free retort. Batch drum retort/TLUD in Stage 0; SPEC-AUG-200 continuous auger reactor with condenser, water seal and flare/afterburner in Stage 2."
+      },
+      {
+        "id": "extrusion",
+        "label": "Extrusion",
+        "note": "Cooled char is milled, blended with ~6% food-grade starch, pressed into uniform briquettes and cured before packing."
+      },
+      {
+        "id": "delivery",
+        "label": "Delivery",
+        "note": "Direct in-house delivery: swap-bucket loops in Stages 0–1, then a van route to tikka stalls, shisha lounges, kashta buyers and nurseries. No third-party freight."
+      }
+    ],
+    "flowNote": "The drawing is a schematic of the deck’s process, not a build or operating guide. Equipment is selected and signed off with qualified engineering support."
+  },
+  "supply": {
+    "note": "These are conversations recorded in the pitch deck, not signed supply agreements. Readiness is the deck’s own status. Direct contacts are held in the working file and are not published here.",
+    "coffee": [
+      {
+        "supplier": "NOMAD",
+        "readiness": "Very willing and extremely positive",
+        "next": "Ready once the City Centre permit is issued. City Centre Bahrain outlet."
+      },
+      {
+        "supplier": "Brunch & Cake",
+        "readiness": "Very polite and willing",
+        "next": "Ready after discussion with franchise heads."
+      },
+      {
+        "supplier": "Caribou Coffee",
+        "readiness": "Most probably willing",
+        "next": "Decision pending; follow-up needed."
+      },
+      {
+        "supplier": "Illy",
+        "readiness": "Contact provided",
+        "next": "Decision upon formal response."
+      },
+      {
+        "supplier": "Starbucks",
+        "readiness": "Decision pending",
+        "next": "Discussion at The Avenues Mall branch."
+      },
+      {
+        "supplier": "Cinnabon",
+        "readiness": "Least likely supplier",
+        "next": "Low priority; contact logged."
+      }
+    ],
+    "findings": [
+      {
+        "title": "Key permit and market finding",
+        "points": [
+          "A City Centre Bahrain collection permit is required for mall pickups.",
+          "Ask for solid spent coffee grounds only: no liquids, milk, syrups or detergents.",
+          "Account for local competition: ReQahwa, Nespresso/GCCC."
+        ]
+      },
+      {
+        "title": "Palm waste supplier",
+        "points": [
+          "Partner route: Riffa Views, with a municipal/VCC backup.",
+          "Goal: clean pruned date-palm fronds (sa’af) for co-feedstock density and burn.",
+          "Cost: 0 BHD raw material; only pickup fuel, pest and weed screening, and shredding."
+        ]
+      },
+      {
+        "title": "Logistics: 100% in-house",
+        "points": [
+          "Operations: swap-bucket loops in Stages 0–1; a van route in Stage 2 for cafés and drops to tikka, shisha, kashta and nurseries.",
+          "Scalability is gated to route capacity and order volume, avoiding third-party freight fees."
+        ]
+      }
+    ],
+    "sourceIds": ["pitch_deck"]
+  },
+  "safety": {
+    "statement": "The design needs qualified engineering sign-off.",
+    "text": "Pyrolysis runs hot and produces combustible gas. Before anything is built or run outside a supervised test, the retort, gas path, flare and controls need review by a qualified engineer and the permits named in the plan (SCE, municipality, EWA, LMRA). This public page describes the process; it does not show how to build or operate it.",
+    "layers": [
+      "Trained founders and team only on the test spot; no public access to the equipment.",
+      "A vented outdoor test spot for Stage 0, like a house garage or a supervised school or farm bay.",
+      "Oxygen-free retort with a condenser and tar trap, never an open burn.",
+      "A water-bubbler seal and flare/afterburner on the continuous unit.",
+      "PPE and fire safety at every stage.",
+      "SCE controls, municipal fee and EWA tariffs before the Stage 2 bay is operated.",
+      "LMRA, GOSI, medical and benefits cover before the first hire.",
+      "Quarterly weighed landfill-diversion reporting and a written emergency plan."
+    ],
+    "sourceIds": ["pitch_deck"]
+  },
+  "status": {
+    "lead": "Pre-production. The first proof is a burn test.",
+    "text": "Stage 0 has not been run yet, so there are no measured sales, no signed LOIs and no supplier agreements. The supply-chain work is a set of live conversations. We publish only what has been measured; everything else says so.",
+    "sourceIds": ["pitch_deck"]
+  },
+  "ask": {
+    "nextStageId": "stage-0",
+    "nextHeadline": "Prove it burns.",
+    "pathNote": "Four gates, released one at a time. Stage 1 follows Stage 0; Stage 2 is triggered at ~300+ kg a month in committed demand or a grant; Stage 3 is gated to signed B2B and retail LOIs.",
+    "sumNote": "Funding the four gates in sequence adds up to roughly BHD 6,600–9,000 across the plan ranges. None of it is requested up front.",
+    "sourceIds": ["pitch_deck"]
+  }
+}

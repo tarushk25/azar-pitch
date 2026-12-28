@@ -1,0 +1,74 @@
+[
+  {
+    "id": "climate_2019",
+    "kind": "external",
+    "title": "Mitigation of CO2e Emissions from the Municipal Solid Waste Sector in the Kingdom of Bahrain",
+    "url": "https://doi.org/10.3390/cli7080100",
+    "supportedFigure": "Bahrain’s municipal solid waste stream, the share sent to the Askar landfill, and the landfill’s limited remaining capacity. Climate 2019, 7(8), 100.",
+    "accessDate": "2026-12-28"
+  },
+  {
+    "id": "su14031134",
+    "kind": "external",
+    "title": "Date Palm Tree Waste Recycling: Treatment and Processing for Potential Engineering Applications",
+    "url": "https://doi.org/10.3390/su14031134",
+    "supportedFigure": "Date-palm waste as a feedstock and its processing routes. Sustainability 2022, 14(3), 1134.",
+    "accessDate": "2026-12-28"
+  },
+  {
+    "id": "en13010054",
+    "kind": "external",
+    "title": "Valorization of Bio-Briquette Fuel by Using Spent Coffee Ground as an External Additive",
+    "url": "https://doi.org/10.3390/en13010054",
+    "supportedFigure": "Spent coffee grounds used as an additive in bio-briquette fuel. Energies 2019, 13(1), 54.",
+    "accessDate": "2026-12-28"
+  },
+  {
+    "id": "en17205082",
+    "kind": "external",
+    "title": "Comprehensive Review of Biomass Pyrolysis: Conventional and Advanced Technologies, Reactor Designs, Product Compositions and Yields",
+    "url": "https://doi.org/10.3390/en17205082",
+    "supportedFigure": "Pyrolysis technologies, reactor designs and product yields. Energies 2024, 17(20), 5082.",
+    "accessDate": "2026-12-28"
+  },
+  {
+    "id": "frontiers_2023",
+    "kind": "external",
+    "title": "An overview of solid waste management and privatization in kingdom of Bahrain",
+    "url": "https://doi.org/10.3389/fenvs.2023.1302711",
+    "supportedFigure": "Bahrain’s solid-waste management system and policy context. Frontiers in Environmental Science, 2023.",
+    "accessDate": "2026-12-28"
+  },
+  {
+    "id": "en9050374",
+    "kind": "external",
+    "title": "Chemical Analysis of Different Parts of Date Palm (Phoenix dactylifera L.) Using Ultimate, Proximate and Thermo-Gravimetric Techniques for Energy Production",
+    "url": "https://doi.org/10.3390/en9050374",
+    "supportedFigure": "Composition and energy potential of different date-palm parts. Energies 2016, 9(5), 374.",
+    "accessDate": "2026-12-28"
+  },
+  {
+    "id": "en15051941",
+    "kind": "external",
+    "title": "Pyrolysis of Biomass Wastes into Carbon Materials",
+    "url": "https://doi.org/10.3390/en15051941",
+    "supportedFigure": "Conversion of biomass wastes into carbon materials by pyrolysis. Energies 2022, 15(5), 1941.",
+    "accessDate": "2026-12-28"
+  },
+  {
+    "id": "wits_2024",
+    "kind": "external",
+    "title": "World Bank WITS — Wood charcoal imports by country, 2024",
+    "url": "https://wits.worldbank.org/trade/comtrade/en/country/ALL/year/2024/tradeflow/Imports/partner/WLD/product/440200",
+    "supportedFigure": "Bahrain imported about 10,200 tonnes of wood charcoal (HS 4402) in 2024, the same order as the deck’s rounded ~10,100 tonnes a year. WITS/UN Comtrade, accessed 2026.",
+    "accessDate": "2026-12-28"
+  },
+  {
+    "id": "pitch_deck",
+    "kind": "internal",
+    "title": "Azar pitch deck and stage model (team-supplied, 2026)",
+    "url": null,
+    "supportedFigure": "The problem framing and 75% diversion target as stated, the four-stage budget plan, CapEx, OpEx and ROI estimates, supply-chain readiness, roles and phased operations. These are planning estimates from the team, not audited results or signed agreements.",
+    "accessDate": "2026-12-28"
+  }
+]
